@@ -1,0 +1,19 @@
+### Compilação ###
+out/
+build/
+*.class
+*.jar
+
+### Gradle e Kotlin ###
+.gradle/
+.kotlin/
+
+### IDEs ###
+.idea/
+*.iml
+.vscode/
+
+### Logs e sistema operacional ###
+*.log
+.DS_Store
+Thumbs.db
